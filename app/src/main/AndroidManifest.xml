@@ -15,7 +15,7 @@
         android:usesCleartextTraffic="false">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.realwar.game.MainActivity"
             android:screenOrientation="landscape"
             android:exported="true">
 
@@ -27,4 +27,5 @@
         </activity>
 
     </application>
+
 </manifest>
